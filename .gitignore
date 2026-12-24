@@ -32,3 +32,17 @@ node_modules/
 .vscode/
 .idea/
 .claude/
+
+# 인증 정보와 로컬 키 사본
+tmdb-key.*
+tmdb-key-*
+tmdb-key~
+.npmrc
+.netrc
+*.p12
+*.pfx
+
+# SQLite 보조 파일과 데이터 내보내기
+*.sqlite3-*
+*.sql
+*.dump
