@@ -1,0 +1,34 @@
+# 비밀 값: 절대 올리지 않습니다
+tmdb-key
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+secrets/
+credentials*.json
+
+# 회원 정보(아이디·비밀번호 해시)가 든 데이터베이스
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.db-*
+
+# 기록·백업·임시 파일
+*.log
+logs/
+*.bak
+*백업*
+*.zip
+*.tmp
+
+# 설치하면 다시 생기는 것
+node_modules/
+
+# 맥과 편집기가 만드는 파일
+._*
+.DS_Store
+.vscode/
+.idea/
+.claude/
