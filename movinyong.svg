@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>무비뇽 프로덕션</title>
+<path fill="#fff5df" fill-rule="evenodd" d="M2 6 32 20V58L2 44Z M6 14v5l5 2v-5Z M6 24v5l5 2v-5Z M6 34v5l5 2v-5Z"/>
+<path fill="#cebea6" d="M21 15 32 20V58L21 53Z"/>
+<path fill="#ff4538" d="M32 20 62 6V44L32 58Z"/>
+<path fill="#bb2629" d="M32 20 39 16.75V54.75L32 58Z"/>
+<path fill="#fff9eb" d="M42 23 56 31 42 41Z"/>
+</svg>
